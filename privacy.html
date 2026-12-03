@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>プライバシーポリシー(TaskPacer) | TaskPacer</title>
+<style>
+:root{--ink:#1a1d23;--sub:#5b626e;--line:#e4e7ec;--bg:#fff;--accent:#2563eb;}
+  @media (prefers-color-scheme:dark){
+    :root{--ink:#e8eaed;--sub:#a8b0bd;--line:#2b3038;--bg:#14171c;--accent:#60a5fa;}
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic",Meiryo,sans-serif;
+    line-height:1.9;font-size:16px;-webkit-text-size-adjust:100%}
+  main{max-width:760px;margin:0 auto;padding:40px 20px 40px}
+  h1{font-size:1.7rem;line-height:1.4;margin:0 0 1.5rem;letter-spacing:-.01em}
+  h2{font-size:1.15rem;margin:2.6rem 0 .8rem;padding-top:1.4rem;border-top:1px solid var(--line)}
+  h3{font-size:1rem;margin:1.8rem 0 .5rem;color:var(--sub)}
+  p{margin:0 0 1rem}
+  ul{margin:0 0 1rem;padding-left:1.3rem}
+  li{margin-bottom:.4rem}
+  hr{border:0;border-top:1px solid var(--line);margin:2rem 0}
+  a{color:var(--accent);word-break:break-all}
+  code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.9em;
+    background:rgba(128,128,128,.13);padding:.1em .35em;border-radius:4px}
+  .tw{overflow-x:auto;margin:0 0 1.2rem}
+  table{border-collapse:collapse;width:100%;min-width:420px;font-size:.92rem}
+  th,td{border:1px solid var(--line);padding:.6rem .7rem;text-align:left;vertical-align:top}
+  th{background:rgba(128,128,128,.08);font-weight:600}
+  footer{max-width:760px;margin:0 auto;padding:0 20px 60px;color:var(--sub);font-size:.88rem}
+  footer nav{border-top:1px solid var(--line);padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.3rem .9rem}
+  footer nav a{color:var(--sub)}
+</style>
+</head>
+<body>
+<main>
+<h1>プライバシーポリシー(TaskPacer)</h1>
+<ul>
+<li>対象アプリ: TaskPacer(iOS専用。開発コード名/リポジトリ名: WorkTimer)</li>
+<li>制定日: 2026-12-03</li>
+<li>最終改定日: 2026-12-03(初版)</li>
+<li>作成時点のバージョン: 本文書は2026年12月時点のアプリの実装内容(Google AdMobによるネイティブ広告表示、RevenueCat経由のアプリ内課金(広告除去)、ATT(App Tracking Transparency)同意フローをいずれも実装済み)を反映したものです。</li>
+</ul>
+<p>開発者(以下「本開発者」といいます)は、本開発者が提供するiOSアプリケーション「TaskPacer」(以下「本アプリ」といいます)における利用者情報の取り扱いについて、以下のとおりプライバシーポリシー(以下「本ポリシー」といいます)を定めます。</p>
+<h2>1. 本アプリが収集する情報</h2>
+<p>本アプリ内で記録される情報(作業タイトル、タグ名、作業の開始・終了時刻等。以下「記録データ」といいます)は、引き続きすべて利用者の端末内のローカルデータベース(SQLite)にのみ保存され、本開発者を含め本開発者や第三者のサーバーに送信されることはありません。</p>
+<p>一方、本アプリは広告表示およびアプリ内課金のために、以下の第三者サービス(SDK)を組み込んでおり、これらを通じて一部の情報が外部に送信されます。</p>
+<h3>(1) 広告配信: Google AdMob(Google Mobile Ads SDK)</h3>
+<p>本アプリは、広告(ネイティブ広告)を表示するためにGoogle AdMob(Google Mobile Ads SDK)を組み込んでいます。広告の配信・測定のため、広告識別子(IDFA等のDevice ID)、おおよその位置情報、デバイス情報等が、Google社(第三者)に送信される場合があります。広告識別子がトラッキング目的で利用されるかどうかは、ATT(App Tracking Transparency)における利用者の許諾の有無によって異なります。詳細は第3節をご覧ください。</p>
+<ul>
+<li>Googleのプライバシーポリシー: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
+</ul>
+<h3>(2) アプリ内課金: RevenueCat</h3>
+<p>本アプリは、アプリ内課金(広告除去機能の購入)の管理のためにRevenueCatを組み込んでいます。購入手続きに伴い、購入履歴(Purchase History)等の情報がRevenueCat社に送信されます。</p>
+<ul>
+<li>RevenueCatのプライバシーポリシー: <a href="https://www.revenuecat.com/privacy/">https://www.revenuecat.com/privacy/</a></li>
+</ul>
+<p>本アプリ自体は、利用者の氏名・メールアドレス・電話番号等の入力を求めず、これらを直接収集することはありません。ただし、上記の第三者サービスを通じて送信される情報の取り扱いについては、各社のプライバシーポリシーもあわせてご確認ください。</p>
+<p>本アプリは以下の技術的特徴を持ちます。</p>
+<ul>
+<li>本アプリ自体はログイン機能・会員登録機能を持たず、氏名・メールアドレス・電話番号等の個人情報の入力を求めません。</li>
+<li>記録データは、すべて利用者の端末内のローカルデータベース(SQLite)にのみ保存されます。本開発者は独自の外部サーバー・バックエンドを持たず、記録データが本開発者のサーバーに送信されることはありません。</li>
+<li>広告表示・アプリ内課金に関連する通信は、上記(1)(2)のとおりGoogle AdMob SDK・RevenueCat SDKを通じて行われます。これらの機能を利用する際、本アプリはインターネット接続を必要とします。</li>
+<li>本アプリをアンインストールすると、端末内に保存された記録データは削除されます(iOSの標準的な挙動によります)。</li>
+</ul>
+<h3>補足(Appleの取り扱いに関する注記)</h3>
+<p>Apple社の公式ガイダンス(App Privacy on the App Store)に基づき、デバイス上でのみ処理され外部に送信されないデータは「収集」に該当しないものとして扱われます。本アプリの記録データ(作業タイトル・タグ名・作業時刻等)はこれに該当します。</p>
+<p>一方、広告識別子(Device ID)等をGoogle(第三者)に送信するAdMobの利用、および購入履歴(Purchase History)をRevenueCat社に送信するアプリ内課金の実装により、これらのデータはApple社の定義上「収集」に該当します。該当するデータの種類の詳細については、App Store上のプライバシー情報(いわゆる「栄養成分表示」/App Privacyラベル)をご確認ください。</p>
+<h2>2. アクセス許可(OS権限)について</h2>
+<p>本アプリは、現時点でカメラ・位置情報・連絡先・通知等、記録データの入力以外に関わるOSの権限を要求しません。将来、権限の要求が必要な機能を追加する場合は、追加前に本ポリシーを改定し、利用目的を明示します。</p>
+<p>なお、広告配信に関するトラッキングの許諾(ATT)については、第3節のとおりiOSの標準的な許諾ダイアログを通じて利用者の意思確認を行います。</p>
+<h2>3. 広告識別子・トラッキングについて(ATT)</h2>
+<p>本アプリは、広告識別子(IDFA等)をトラッキング目的で利用することについて、iOSのATT(App Tracking Transparency)の仕組みを通じて利用者に許諾を求めます。</p>
+<ul>
+<li><strong>許諾した場合</strong>: パーソナライズ広告(利用者の興味関心等に基づいた広告)が配信され、広告識別子がGoogle(AdMob)に共有されます。</li>
+<li><strong>許諾しない場合、またはATTのダイアログで「Appにトラッキングしないように要求」を選択した場合</strong>: 広告識別子は取得されず(iOSの仕様により端末上でゼロ値として扱われます)、非パーソナライズ広告が配信されます。</li>
+</ul>
+<p>利用者は、本アプリの初回起動時等に表示されるATTのダイアログで意思表示を行うほか、いつでもiOSの設定アプリ(設定 &gt; プライバシーとセキュリティ &gt; トラッキング)から、本アプリに対するトラッキングの許諾設定を変更することができます。</p>
+<p>なお、本アプリは解析(アナリティクス)SDK・クラッシュレポートSDKは組み込んでいません(広告配信目的のGoogle AdMob SDK、決済管理目的のRevenueCat SDKのみを組み込んでいます)。</p>
+<p>広告識別子等がGoogle(AdMob)に送信された後の取り扱いについては、Googleのプライバシーポリシー(<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>)をご確認ください。</p>
+<h2>4. 未成年者の利用について</h2>
+<p>本アプリは個人情報を収集しないため、年齢確認の仕組みを設けていません。ただし、本アプリの対象は主に社会人を想定しています。</p>
+<h2>5. 本ポリシーの変更</h2>
+<p>本ポリシーの内容は、本アプリの機能追加・法令改正等に応じて、本開発者が事前の予告なく変更することがあります。変更後の内容は、本アプリ内または本アプリのApp Store掲載ページに掲示した時点から効力を持ちます。重要な変更がある場合は、可能な範囲でアプリ内の告知等により利用者にお知らせします。</p>
+<h2>6. 今後の改定予定</h2>
+<p>本文書はGoogle AdMobによる広告表示、RevenueCat経由のアプリ内課金(広告除去)、ATT同意フローの実装状況を反映済みです。本文書作成時点(2026年12月)で、他に実装を予定している追加機能はありません。将来、新たな機能(解析SDKの導入等)を追加する場合は、実装前またはApp Store提出前に本ポリシーを改定し、収集するデータの種類・利用目的・第三者への提供状況を追記します。</p>
+<h2>7. お問い合わせ窓口</h2>
+<p>本ポリシーまたは本アプリの個人情報の取り扱いに関するお問い合わせは、以下の窓口までご連絡ください。</p>
+<ul>
+<li>開発者名: 花嶋勇輝</li>
+<li>連絡先メールアドレス: kurofune.dev@gmail.com</li>
+</ul>
+</main>
+<footer>
+  <nav>
+    <a href="terms.html">利用規約</a>
+    <a href="tokushoho.html">特定商取引法に基づく表記</a>
+    <a href="support.html">サポート</a>
+  </nav>
+</footer>
+</body>
+</html>
